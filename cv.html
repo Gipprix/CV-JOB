@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Nhà phát triển phần mềm</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --secondary-color: #3498db;
+            --accent-color: #e74c3c;
+            --light-color: #ecf0f1;
+            --dark-color: #2c3e50;
+            --text-color: #333;
+            --light-text: #777;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f9f9f9;
+            color: var(--text-color);
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+        }
+        
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 30px 0;
+            border-bottom: 2px solid var(--secondary-color);
+        }
+        
+        .header-info h1 {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+        
+        .header-info h2 {
+            font-size: 1.2rem;
+            color: var(--secondary-color);
+            font-weight: normal;
+        }
+        
+        .contact-info {
+            text-align: right;
+        }
+        
+        .contact-info p {
+            margin-bottom: 5px;
+        }
+        
+        section {
+            margin: 30px 0;
+        }
+        
+        h3 {
+            color: var(--primary-color);
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+        
+        .summary {
+            background-color: var(--light-color);
+            padding: 20px;
+            border-radius: 5px;
+        }
+        
+        .project {
+            margin-bottom: 30px;
+            padding: 20px;
+            border-left: 4px solid var(--secondary-color);
+            background-color: #f8f9fa;
+        }
+        
+        .project h4 {
+            font-size: 1.2rem;
+            color: var(--dark-color);
+            margin-bottom: 10px;
+        }
+        
+        .project .technologies {
+            display: flex;
+            flex-wrap: wrap;
+            margin: 10px 0;
+        }
+        
+        .tech-tag {
+            background-color: var(--secondary-color);
+            color: white;
+            padding: 5px 10px;
+            border-radius: 3px;
+            margin-right: 10px;
+            margin-bottom: 10px;
+            font-size: 0.9rem;
+        }
+        
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        
+        .skill-category h4 {
+            color: var(--primary-color);
+            margin-bottom: 10px;
+        }
+        
+        .skill-item {
+            margin-bottom: 15px;
+        }
+        
+        .skill-name {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+        }
+        
+        .skill-bar {
+            height: 8px;
+            background-color: #e9ecef;
+            border-radius: 4px;
+            overflow: hidden;
+        }
+        
+        .skill-level {
+            height: 100%;
+            background-color: var(--secondary-color);
+        }
+        
+        footer {
+            text-align: center;
+            padding: 20px 0;
+            color: var(--light-text);
+            font-size: 0.9rem;
+            border-top: 1px solid #eee;
+        }
+        
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .contact-info {
+                text-align: center;
+                margin-top: 20px;
+            }
+            
+            .skills-container {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-info">
+                <h1>NGUYỄN DƯƠNG HOÀNG SƠN</h1>
+                <h2>Lập trình viên phần mềm</h2>
+            </div>
+            <div class="contact-info">
+                <p>📧 gipprixnguyen@gmail.com</p>
+                <p>📞 0369 979 233</p>
+                <p>🔗 github.com/Gipprix</p>
+            </div>
+        </header>
+        
+        <section class="summary">
+            <h3>GIỚI THIỆU</h3>
+            <p>Lập trình viên với kinh nghiệm trong API, xử lý dữ liệu và game. Có kiến thức cơ bản về các ngôn ngữ lập trình python C++ và các framework phát triển game. Luôn tìm tòi và học hỏi những công nghệ mới để nâng cao kỹ năng và tạo ra những sản phẩm chất lượng.</p>
+        </section>
+        
+        <section class="projects">
+            <h3>DỰ ÁN NỔI BẬT</h3>
+            
+            <div class="project">
+                <h4>Hệ điều hành NLHDH</h4>
+                <p>Dự án xây dựng API trung gian để kết nối ứng dụng order của khách hàng trực tiếp tới hệ thống của nhà hàng. Nhân viên có thể xem các đơn hàng mới, chi tiết món ăn và trạng thái order ngay lập tức trên màn hình quản lý.</p>
+                <div class="technologies">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">SQL</span>
+                    <span class="tech-tag">API</span>
+                    <span class="tech-tag">Low-level Programming</span>
+                </div>
+                <p>🔗 <a href="https://github.com/Gipprix/NLHDH" target="_blank">github.com/Gipprix/NLHDH</a></p>
+            </div>
+            
+            <div class="project">
+                <h4>Ứng dụng NMKHDL (nhóm 2 người) </h4>
+                <p>Dự án thu thâp, xử lý và phân tích dữ liệu về các quán ăn trên địa bàn thành phố Hà Nội.</p>
+                <div class="technologies">
+                    <span class="tech-tag">Python</span>
+                    <span class="tech-tag">SQL</span>
+                </div>
+                <p>🔗 <a href="https://github.com/Gipprix/NMKHDL" target="_blank">github.com/Gipprix/NMKHDL</a></p>
+            </div>
+            
+            <div class="project">
+                <h4>Game Happy Farm (nhóm 5 người) </h4>
+                <p>Game mô phỏng nông trại với đồ họa đẹp mắt và gameplay hấp dẫn.</p>
+                <div class="technologies">
+                    <span class="tech-tag">Unity</span>
+                    <span class="tech-tag">Game Development</span>
+                    <span class="tech-tag">Đồ họa 2D</span>
+                </div>
+                <p>🔗 <a href="https://github.com/Gipprix/Game-Happy-Farm" target="_blank">github.com/Gipprix/Game-Happy-Farm</a></p>
+            </div>
+        </section>
+        
+        <section class="skills">
+            <h3>KỸ NĂNG</h3>
+            <div class="skills-container">
+                <div class="skill-category">
+                    <h4>Ngôn ngữ lập trình</h4>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>Python</span>
+                            <span>60%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 60%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>C++</span>
+                            <span>40%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 40%;"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-name">
+                            <span>SQL</span>
+                            <span>40%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-level" style="width: 40%;"></div>
+                        </div>
+                    </div>
+                </div>
+                
+               
+        
+        <section class="education">
+            <h3>HỌC VẤN</h3>
+            <p><strong>Đại học Thăng Long</strong> - Chuyên ngành Khoa học Máy tính (2022-2026)</p>
+        </section>
+        
+        <footer>
+            <p>CV được tạo bởi Nguyen Dương Hoàng Sơn - Cập nhật: 09/2025</p>
+        </footer>
+    </div>
+</body>
+</html>
